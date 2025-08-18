@@ -1,41 +1,49 @@
-### Realestate Management
+# 🏡 Real Estate Management App for Frappe
 
-app to manage real state 
+A simple real estate management application built on **Frappe Framework v15**.  
+This app helps manage **properties, units, tenants, leases, payments**, and app-level settings.
 
-### Installation
+---
 
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
+## 📌 Features
+- Manage **Properties** (with units as child table)
+- Track **Tenants** and their details
+- Create **Leases** (submittable, auto sets end date from settings)
+- Record **Payments** (submittable)
+- Centralized **Real Estate Settings** (default lease duration, reminders, etc.)
+- Auto-count property units
+- Role-based permissions (Property Manager, Accountant, Tenant)
 
-```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch develop
-bench install-app realestate_management
-```
+---
 
-### Contributing
+## 🗂 Doctypes
+### 1. Property
+- Property Name, Code, City, Address
+- Manager (Link → User)
+- Units (Child Table: Property Unit)
+- No. of Units (auto-calculated)
 
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
+### 2. Property Unit (Child Table)
+- Unit Name, Floor, Status, Rent Price
 
-```bash
-cd apps/realestate_management
-pre-commit install
-```
+### 3. Tenant
+- Name, Phone, Email, Address, Linked User
 
-Pre-commit is configured to use the following tools for checking and formatting your code:
+### 4. Lease (Submittable)
+- Tenant, Property, Unit, Start/End Date, Rent, Status
 
-- ruff
-- eslint
-- prettier
-- pyupgrade
+### 5. Payment (Submittable)
+- Tenant, Lease, Amount Paid, Mode of Payment, Status
 
-### CI
+### 6. Real Estate Settings (Single)
+- Default Lease Months
+- Reminder Days
+- Default Manager
 
-This app can use GitHub Actions for CI. The following workflows are configured:
+---
 
-- CI: Installs this app and runs unit tests on every push to `develop` branch.
-- Linters: Runs [Frappe Semgrep Rules](https://github.com/frappe/semgrep-rules) and [pip-audit](https://pypi.org/project/pip-audit/) on every pull request.
-
-
-### License
-
-mit
+## ⚙️ Installation
+1. Install app into your site:
+   ```bash
+   bench get-app real_estate_management https://github.com/YOUR_USERNAME/real_estate_management.git
+   bench --site YOUR_SITE install-app real_estate_management

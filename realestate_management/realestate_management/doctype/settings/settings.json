@@ -1,0 +1,55 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-18 12:04:22.128960",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "default_lease_months",
+  "reminder_days",
+  "default_manager"
+ ],
+ "fields": [
+  {
+   "fieldname": "default_lease_months",
+   "fieldtype": "Int",
+   "label": "Default Lease Months"
+  },
+  {
+   "fieldname": "reminder_days",
+   "fieldtype": "Int",
+   "label": "Reminder Days"
+  },
+  {
+   "fieldname": "default_manager",
+   "fieldtype": "Link",
+   "label": "Default Manager",
+   "options": "User"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-08-18 12:07:21.965692",
+ "modified_by": "Administrator",
+ "module": "Realestate Management",
+ "name": "Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
