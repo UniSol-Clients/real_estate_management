@@ -1,6 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "TNT.#####",
  "creation": "2025-08-18 00:26:00.872991",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -35,8 +36,8 @@
   },
   {
    "fieldname": "data",
-   "fieldtype": "Data",
-   "label": "Data"
+   "fieldtype": "Date",
+   "label": "Date"
   },
   {
    "fieldname": "section_break_lvrt",
@@ -51,10 +52,11 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-18 00:29:57.244860",
+ "modified": "2025-08-18 12:36:03.908371",
  "modified_by": "Administrator",
  "module": "Realestate Management",
  "name": "Tenant",
+ "naming_rule": "Expression (old style)",
  "owner": "Administrator",
  "permissions": [
   {

@@ -1,7 +1,27 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual envs
+env/
+.venv/
+venv/
+
+# Node / build
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# OS / Editor files
 .DS_Store
-*.pyc
-*.egg-info
-*.swp
-tags
-node_modules
-__pycache__
+.vscode/
+.idea/
+
+# Bench / Sites (ignore site data, but NOT app code)
+sites/
+assets/
+public/

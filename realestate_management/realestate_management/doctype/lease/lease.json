@@ -16,6 +16,7 @@
   "start_date",
   "end_date",
   "rent_amount",
+  "section_break_cznj",
   "status"
  ],
  "fields": [
@@ -80,13 +81,17 @@
   {
    "fieldname": "column_break_wyel",
    "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_cznj",
+   "fieldtype": "Section Break"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-08-18 11:10:13.307680",
+ "modified": "2025-08-18 12:49:44.403820",
  "modified_by": "Administrator",
  "module": "Realestate Management",
  "name": "Lease",
