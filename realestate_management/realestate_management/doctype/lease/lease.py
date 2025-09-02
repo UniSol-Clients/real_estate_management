@@ -7,7 +7,7 @@ from frappe.utils import add_months
 
 class Lease(Document):
     def before_insert(self):
-        settings = frappe.get_single("Real Estate Settings")
+        settings = frappe.get_single("Settings")
         if settings.default_lease and self.start_date and not self.end_date:
             self.end_date = add_months(self.start_date, settings.default_lease)
 

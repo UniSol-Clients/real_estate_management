@@ -11,11 +11,13 @@
   "lease_title",
   "tenant",
   "property",
+  "deposit",
   "column_break_wyel",
   "unit",
   "start_date",
   "end_date",
   "rent_amount",
+  "notes",
   "section_break_cznj",
   "status"
  ],
@@ -85,13 +87,24 @@
   {
    "fieldname": "section_break_cznj",
    "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "deposit",
+   "fieldtype": "Currency",
+   "label": "Security Deposit"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-08-18 12:49:44.403820",
+ "modified": "2025-08-30 11:20:01.056230",
  "modified_by": "Administrator",
  "module": "Realestate Management",
  "name": "Lease",
@@ -99,6 +112,7 @@
  "owner": "Administrator",
  "permissions": [
   {
+   "cancel": 1,
    "create": 1,
    "delete": 1,
    "email": 1,
