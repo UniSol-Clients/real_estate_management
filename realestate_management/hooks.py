@@ -137,13 +137,17 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+    "Maintenance Request": {
+        "on_update": [
+            "realestate_management.realestate_management.doctype.maintenance_request.maintenance_request.update_total_cost",
+            "realestate_management.realestate_management.doctype.maintenance_request.maintenance_request.create_todo_on_assignment"
+        ],
+        "after_save": "realestate_management.realestate_management.doctype.maintenance_request.maintenance_request.create_todo_on_assignment"
+    }
+}
+
+
 
 # Scheduled Tasks
 # ---------------

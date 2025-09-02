@@ -7,7 +7,8 @@
  "field_order": [
   "default_lease_months",
   "reminder_days",
-  "default_manager"
+  "default_manager",
+  "default_lease"
  ],
  "fields": [
   {
@@ -25,14 +26,20 @@
    "fieldtype": "Link",
    "label": "Default Manager",
    "options": "User"
+  },
+  {
+   "description": "Number of months to auto-set lease end date",
+   "fieldname": "default_lease",
+   "fieldtype": "Data",
+   "label": "Default Lease"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2025-08-18 12:07:21.965692",
- "modified_by": "Administrator",
+ "modified": "2025-08-28 16:47:07.400312",
+ "modified_by": "abc@gmail.com",
  "module": "Realestate Management",
  "name": "Settings",
  "owner": "Administrator",
